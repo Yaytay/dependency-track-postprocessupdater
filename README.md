@@ -72,7 +72,7 @@ Expected payload includes:
 - project name and version
 - optional description, properties, and team UUIDs
 - tags
-- suppressions
+- suppressions (see [suppression format](SUPPRESSIONS.MD))
 
 Example:
 
